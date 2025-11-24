@@ -1,0 +1,495 @@
+INFO 2025-11-23 22:42:05,070 autoreload Watching for file changes with StatReloader
+INFO 2025-11-23 22:46:20,033 autoreload /Users/dave/Desktop/theSpace/bar-club-management-system/backend/config/asgi.py changed, reloading.
+INFO 2025-11-23 22:46:23,828 autoreload Watching for file changes with StatReloader
+INFO 2025-11-23 22:46:44,755 autoreload /Users/dave/Desktop/theSpace/bar-club-management-system/backend/config/__init__.py changed, reloading.
+INFO 2025-11-23 22:46:47,680 autoreload Watching for file changes with StatReloader
+WARNING 2025-11-24 02:17:04,895 runserver HTTP GET /api/ 401 [0.12, 127.0.0.1:50802]
+INFO 2025-11-24 02:20:25,146 autoreload Watching for file changes with StatReloader
+WARNING 2025-11-24 02:23:03,513 runserver HTTP GET / 404 [0.03, 127.0.0.1:54471]
+INFO 2025-11-24 02:23:27,352 runserver HTTP GET /api/docs/ 200 [0.03, 127.0.0.1:54471]
+ERROR 2025-11-24 02:23:28,543 log Internal Server Error: /api/schema/
+Traceback (most recent call last):
+  File "/Users/dave/miniforge3/lib/python3.12/site-packages/asgiref/sync.py", line 489, in thread_handler
+    raise exc_info[1]
+  File "/Users/dave/miniforge3/lib/python3.12/site-packages/django/core/handlers/exception.py", line 42, in inner
+    response = await get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/dave/miniforge3/lib/python3.12/site-packages/asgiref/sync.py", line 489, in thread_handler
+    raise exc_info[1]
+  File "/Users/dave/miniforge3/lib/python3.12/site-packages/django/core/handlers/base.py", line 253, in _get_response_async
+    response = await wrapped_callback(
+               ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/dave/miniforge3/lib/python3.12/site-packages/asgiref/sync.py", line 439, in __call__
+    ret = await asyncio.shield(exec_coro)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/dave/miniforge3/lib/python3.12/site-packages/asgiref/current_thread_executor.py", line 40, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/dave/miniforge3/lib/python3.12/site-packages/asgiref/sync.py", line 493, in thread_handler
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/dave/miniforge3/lib/python3.12/site-packages/django/views/decorators/csrf.py", line 65, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/dave/miniforge3/lib/python3.12/site-packages/django/views/generic/base.py", line 104, in view
+    return self.dispatch(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/dave/miniforge3/lib/python3.12/site-packages/rest_framework/views.py", line 509, in dispatch
+    response = self.handle_exception(exc)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/dave/miniforge3/lib/python3.12/site-packages/rest_framework/views.py", line 469, in handle_exception
+    self.raise_uncaught_exception(exc)
+  File "/Users/dave/miniforge3/lib/python3.12/site-packages/rest_framework/views.py", line 480, in raise_uncaught_exception
+    raise exc
+  File "/Users/dave/miniforge3/lib/python3.12/site-packages/rest_framework/views.py", line 506, in dispatch
+    response = handler(request, *args, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/dave/miniforge3/lib/python3.12/site-packages/drf_spectacular/views.py", line 84, in get
+    return self._get_schema_response(request)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/dave/miniforge3/lib/python3.12/site-packages/drf_spectacular/views.py", line 92, in _get_schema_response
+    data=generator.get_schema(request=request, public=self.serve_public),
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/dave/miniforge3/lib/python3.12/site-packages/drf_spectacular/generators.py", line 281, in get_schema
+    paths=self.parse(request, public),
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/dave/miniforge3/lib/python3.12/site-packages/drf_spectacular/generators.py", line 252, in parse
+    operation = view.schema.get_operation(
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/dave/miniforge3/lib/python3.12/site-packages/drf_spectacular/openapi.py", line 99, in get_operation
+    request_body = self._get_request_body()
+                   ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/dave/miniforge3/lib/python3.12/site-packages/drf_spectacular/openapi.py", line 1295, in _get_request_body
+    schema, partial_request_body_required = self._get_request_for_media_type(serializer, direction)
+                                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/dave/miniforge3/lib/python3.12/site-packages/drf_spectacular/openapi.py", line 1327, in _get_request_for_media_type
+    component = self.resolve_serializer(serializer, direction)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/dave/miniforge3/lib/python3.12/site-packages/drf_spectacular/openapi.py", line 1605, in resolve_serializer
+    component.schema = self._map_serializer(serializer, direction, bypass_extensions)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/dave/miniforge3/lib/python3.12/site-packages/drf_spectacular/openapi.py", line 927, in _map_serializer
+    schema = self._map_basic_serializer(serializer, direction)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/dave/miniforge3/lib/python3.12/site-packages/drf_spectacular/openapi.py", line 1020, in _map_basic_serializer
+    for field in serializer.fields.values():
+                 ^^^^^^^^^^^^^^^^^
+  File "/Users/dave/miniforge3/lib/python3.12/site-packages/django/utils/functional.py", line 47, in __get__
+    res = instance.__dict__[self.name] = self.func(instance)
+                                         ^^^^^^^^^^^^^^^^^^^
+  File "/Users/dave/miniforge3/lib/python3.12/site-packages/rest_framework/serializers.py", line 356, in fields
+    for key, value in self.get_fields().items():
+                      ^^^^^^^^^^^^^^^^^
+  File "/Users/dave/miniforge3/lib/python3.12/site-packages/rest_framework/serializers.py", line 1076, in get_fields
+    field_class, field_kwargs = self.build_field(
+                                ^^^^^^^^^^^^^^^^^
+  File "/Users/dave/miniforge3/lib/python3.12/site-packages/rest_framework/serializers.py", line 1222, in build_field
+    return self.build_unknown_field(field_name, model_class)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/dave/miniforge3/lib/python3.12/site-packages/rest_framework/serializers.py", line 1340, in build_unknown_field
+    raise ImproperlyConfigured(
+django.core.exceptions.ImproperlyConfigured: Field name `profile_picture` is not valid for model `User`.
+ERROR 2025-11-24 02:23:28,553 runserver HTTP GET /api/schema/ 500 [0.57, 127.0.0.1:54471]
+ERROR 2025-11-24 02:23:28,739 log Internal Server Error: /api/schema/
+Traceback (most recent call last):
+  File "/Users/dave/miniforge3/lib/python3.12/site-packages/asgiref/sync.py", line 489, in thread_handler
+    raise exc_info[1]
+  File "/Users/dave/miniforge3/lib/python3.12/site-packages/django/core/handlers/exception.py", line 42, in inner
+    response = await get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/dave/miniforge3/lib/python3.12/site-packages/asgiref/sync.py", line 489, in thread_handler
+    raise exc_info[1]
+  File "/Users/dave/miniforge3/lib/python3.12/site-packages/django/core/handlers/base.py", line 253, in _get_response_async
+    response = await wrapped_callback(
+               ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/dave/miniforge3/lib/python3.12/site-packages/asgiref/sync.py", line 439, in __call__
+    ret = await asyncio.shield(exec_coro)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/dave/miniforge3/lib/python3.12/site-packages/asgiref/current_thread_executor.py", line 40, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/dave/miniforge3/lib/python3.12/site-packages/asgiref/sync.py", line 493, in thread_handler
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/dave/miniforge3/lib/python3.12/site-packages/django/views/decorators/csrf.py", line 65, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/dave/miniforge3/lib/python3.12/site-packages/django/views/generic/base.py", line 104, in view
+    return self.dispatch(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/dave/miniforge3/lib/python3.12/site-packages/rest_framework/views.py", line 509, in dispatch
+    response = self.handle_exception(exc)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/dave/miniforge3/lib/python3.12/site-packages/rest_framework/views.py", line 469, in handle_exception
+    self.raise_uncaught_exception(exc)
+  File "/Users/dave/miniforge3/lib/python3.12/site-packages/rest_framework/views.py", line 480, in raise_uncaught_exception
+    raise exc
+  File "/Users/dave/miniforge3/lib/python3.12/site-packages/rest_framework/views.py", line 506, in dispatch
+    response = handler(request, *args, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/dave/miniforge3/lib/python3.12/site-packages/drf_spectacular/views.py", line 84, in get
+    return self._get_schema_response(request)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/dave/miniforge3/lib/python3.12/site-packages/drf_spectacular/views.py", line 92, in _get_schema_response
+    data=generator.get_schema(request=request, public=self.serve_public),
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/dave/miniforge3/lib/python3.12/site-packages/drf_spectacular/generators.py", line 281, in get_schema
+    paths=self.parse(request, public),
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/dave/miniforge3/lib/python3.12/site-packages/drf_spectacular/generators.py", line 252, in parse
+    operation = view.schema.get_operation(
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/dave/miniforge3/lib/python3.12/site-packages/drf_spectacular/openapi.py", line 99, in get_operation
+    request_body = self._get_request_body()
+                   ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/dave/miniforge3/lib/python3.12/site-packages/drf_spectacular/openapi.py", line 1295, in _get_request_body
+    schema, partial_request_body_required = self._get_request_for_media_type(serializer, direction)
+                                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/dave/miniforge3/lib/python3.12/site-packages/drf_spectacular/openapi.py", line 1327, in _get_request_for_media_type
+    component = self.resolve_serializer(serializer, direction)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/dave/miniforge3/lib/python3.12/site-packages/drf_spectacular/openapi.py", line 1605, in resolve_serializer
+    component.schema = self._map_serializer(serializer, direction, bypass_extensions)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/dave/miniforge3/lib/python3.12/site-packages/drf_spectacular/openapi.py", line 927, in _map_serializer
+    schema = self._map_basic_serializer(serializer, direction)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/dave/miniforge3/lib/python3.12/site-packages/drf_spectacular/openapi.py", line 1020, in _map_basic_serializer
+    for field in serializer.fields.values():
+                 ^^^^^^^^^^^^^^^^^
+  File "/Users/dave/miniforge3/lib/python3.12/site-packages/django/utils/functional.py", line 47, in __get__
+    res = instance.__dict__[self.name] = self.func(instance)
+                                         ^^^^^^^^^^^^^^^^^^^
+  File "/Users/dave/miniforge3/lib/python3.12/site-packages/rest_framework/serializers.py", line 356, in fields
+    for key, value in self.get_fields().items():
+                      ^^^^^^^^^^^^^^^^^
+  File "/Users/dave/miniforge3/lib/python3.12/site-packages/rest_framework/serializers.py", line 1076, in get_fields
+    field_class, field_kwargs = self.build_field(
+                                ^^^^^^^^^^^^^^^^^
+  File "/Users/dave/miniforge3/lib/python3.12/site-packages/rest_framework/serializers.py", line 1222, in build_field
+    return self.build_unknown_field(field_name, model_class)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/dave/miniforge3/lib/python3.12/site-packages/rest_framework/serializers.py", line 1340, in build_unknown_field
+    raise ImproperlyConfigured(
+django.core.exceptions.ImproperlyConfigured: Field name `profile_picture` is not valid for model `User`.
+ERROR 2025-11-24 02:23:28,742 runserver HTTP GET /api/schema/ 500 [0.18, 127.0.0.1:54471]
+INFO 2025-11-24 02:24:22,923 autoreload Watching for file changes with StatReloader
+INFO 2025-11-24 02:24:55,260 autoreload Watching for file changes with StatReloader
+ERROR 2025-11-24 02:25:05,545 log Internal Server Error: /api/schema/
+Traceback (most recent call last):
+  File "/Users/dave/miniforge3/lib/python3.12/site-packages/asgiref/sync.py", line 489, in thread_handler
+    raise exc_info[1]
+  File "/Users/dave/miniforge3/lib/python3.12/site-packages/django/core/handlers/exception.py", line 42, in inner
+    response = await get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/dave/miniforge3/lib/python3.12/site-packages/asgiref/sync.py", line 489, in thread_handler
+    raise exc_info[1]
+  File "/Users/dave/miniforge3/lib/python3.12/site-packages/django/core/handlers/base.py", line 253, in _get_response_async
+    response = await wrapped_callback(
+               ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/dave/miniforge3/lib/python3.12/site-packages/asgiref/sync.py", line 439, in __call__
+    ret = await asyncio.shield(exec_coro)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/dave/miniforge3/lib/python3.12/site-packages/asgiref/current_thread_executor.py", line 40, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/dave/miniforge3/lib/python3.12/site-packages/asgiref/sync.py", line 493, in thread_handler
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/dave/miniforge3/lib/python3.12/site-packages/django/views/decorators/csrf.py", line 65, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/dave/miniforge3/lib/python3.12/site-packages/django/views/generic/base.py", line 104, in view
+    return self.dispatch(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/dave/miniforge3/lib/python3.12/site-packages/rest_framework/views.py", line 509, in dispatch
+    response = self.handle_exception(exc)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/dave/miniforge3/lib/python3.12/site-packages/rest_framework/views.py", line 469, in handle_exception
+    self.raise_uncaught_exception(exc)
+  File "/Users/dave/miniforge3/lib/python3.12/site-packages/rest_framework/views.py", line 480, in raise_uncaught_exception
+    raise exc
+  File "/Users/dave/miniforge3/lib/python3.12/site-packages/rest_framework/views.py", line 506, in dispatch
+    response = handler(request, *args, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/dave/miniforge3/lib/python3.12/site-packages/drf_spectacular/views.py", line 84, in get
+    return self._get_schema_response(request)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/dave/miniforge3/lib/python3.12/site-packages/drf_spectacular/views.py", line 92, in _get_schema_response
+    data=generator.get_schema(request=request, public=self.serve_public),
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/dave/miniforge3/lib/python3.12/site-packages/drf_spectacular/generators.py", line 281, in get_schema
+    paths=self.parse(request, public),
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/dave/miniforge3/lib/python3.12/site-packages/drf_spectacular/generators.py", line 252, in parse
+    operation = view.schema.get_operation(
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/dave/miniforge3/lib/python3.12/site-packages/drf_spectacular/openapi.py", line 99, in get_operation
+    request_body = self._get_request_body()
+                   ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/dave/miniforge3/lib/python3.12/site-packages/drf_spectacular/openapi.py", line 1295, in _get_request_body
+    schema, partial_request_body_required = self._get_request_for_media_type(serializer, direction)
+                                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/dave/miniforge3/lib/python3.12/site-packages/drf_spectacular/openapi.py", line 1327, in _get_request_for_media_type
+    component = self.resolve_serializer(serializer, direction)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/dave/miniforge3/lib/python3.12/site-packages/drf_spectacular/openapi.py", line 1605, in resolve_serializer
+    component.schema = self._map_serializer(serializer, direction, bypass_extensions)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/dave/miniforge3/lib/python3.12/site-packages/drf_spectacular/openapi.py", line 927, in _map_serializer
+    schema = self._map_basic_serializer(serializer, direction)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/dave/miniforge3/lib/python3.12/site-packages/drf_spectacular/openapi.py", line 1020, in _map_basic_serializer
+    for field in serializer.fields.values():
+                 ^^^^^^^^^^^^^^^^^
+  File "/Users/dave/miniforge3/lib/python3.12/site-packages/django/utils/functional.py", line 47, in __get__
+    res = instance.__dict__[self.name] = self.func(instance)
+                                         ^^^^^^^^^^^^^^^^^^^
+  File "/Users/dave/miniforge3/lib/python3.12/site-packages/rest_framework/serializers.py", line 356, in fields
+    for key, value in self.get_fields().items():
+                      ^^^^^^^^^^^^^^^^^
+  File "/Users/dave/miniforge3/lib/python3.12/site-packages/rest_framework/serializers.py", line 1076, in get_fields
+    field_class, field_kwargs = self.build_field(
+                                ^^^^^^^^^^^^^^^^^
+  File "/Users/dave/miniforge3/lib/python3.12/site-packages/rest_framework/serializers.py", line 1222, in build_field
+    return self.build_unknown_field(field_name, model_class)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/dave/miniforge3/lib/python3.12/site-packages/rest_framework/serializers.py", line 1340, in build_unknown_field
+    raise ImproperlyConfigured(
+django.core.exceptions.ImproperlyConfigured: Field name `profile_picture` is not valid for model `User`.
+ERROR 2025-11-24 02:25:05,548 runserver HTTP GET /api/schema/ 500 [0.17, 127.0.0.1:55832]
+INFO 2025-11-24 02:25:27,192 autoreload /Users/dave/Desktop/theSpace/bar-club-management-system/backend/apps/accounts/serializers.py changed, reloading.
+INFO 2025-11-24 02:25:27,388 autoreload /Users/dave/Desktop/theSpace/bar-club-management-system/backend/apps/accounts/serializers.py changed, reloading.
+INFO 2025-11-24 02:25:28,960 autoreload Watching for file changes with StatReloader
+INFO 2025-11-24 02:25:28,961 autoreload Watching for file changes with StatReloader
+INFO 2025-11-24 02:25:36,164 runserver HTTP GET /api/schema/ 200 [0.25, 127.0.0.1:56317]
+INFO 2025-11-24 03:50:49,951 runserver HTTP GET /api/docs/ 200 [0.43, 127.0.0.1:64952]
+INFO 2025-11-24 03:50:50,806 runserver HTTP GET /api/schema/ 200 [0.14, 127.0.0.1:64952]
+INFO 2025-11-24 04:21:43,216 autoreload /Users/dave/Desktop/theSpace/bar-club-management-system/backend/config/urls.py changed, reloading.
+INFO 2025-11-24 04:21:43,222 autoreload /Users/dave/Desktop/theSpace/bar-club-management-system/backend/config/urls.py changed, reloading.
+INFO 2025-11-24 04:21:44,476 autoreload Watching for file changes with StatReloader
+INFO 2025-11-24 04:21:44,476 autoreload Watching for file changes with StatReloader
+INFO 2025-11-24 04:21:50,929 autoreload /Users/dave/Desktop/theSpace/bar-club-management-system/backend/config/urls.py changed, reloading.
+INFO 2025-11-24 04:21:50,946 autoreload /Users/dave/Desktop/theSpace/bar-club-management-system/backend/config/urls.py changed, reloading.
+INFO 2025-11-24 04:21:51,524 autoreload Watching for file changes with StatReloader
+INFO 2025-11-24 04:21:51,524 autoreload Watching for file changes with StatReloader
+INFO 2025-11-24 04:26:59,187 runserver HTTP GET /api/health/ 200 [0.14, 127.0.0.1:54102]
+INFO 2025-11-24 04:26:59,684 runserver HTTP GET /api/schema/ 200 [0.44, 127.0.0.1:54115]
+WARNING 2025-11-24 05:23:50,353 runserver HTTP POST /api/auth/login/ 404 [0.20, 127.0.0.1:59997]
+WARNING 2025-11-24 05:23:54,888 runserver HTTP POST /api/auth/login/ 404 [0.03, 127.0.0.1:60069]
+INFO 2025-11-24 05:24:01,539 runserver HTTP POST /api/token/ 200 [0.50, 127.0.0.1:60161]
+INFO 2025-11-24 05:32:31,629 runserver HTTP GET /api/docs/ 200 [0.35, 127.0.0.1:65194]
+INFO 2025-11-24 05:32:32,872 runserver HTTP GET /api/schema/ 200 [0.18, 127.0.0.1:65194]
+INFO 2025-11-24 05:38:21,300 runserver HTTP OPTIONS /api/token/ 200 [0.05, 127.0.0.1:52817]
+INFO 2025-11-24 05:38:21,638 runserver HTTP POST /api/token/ 200 [0.31, 127.0.0.1:52817]
+INFO 2025-11-24 05:38:21,704 runserver HTTP OPTIONS /api/users/me/ 200 [0.00, 127.0.0.1:52817]
+INFO 2025-11-24 05:38:21,775 runserver HTTP GET /api/users/me/ 200 [0.07, 127.0.0.1:52817]
+INFO 2025-11-24 05:38:21,791 runserver HTTP OPTIONS /api/bars-tills/ 200 [0.00, 127.0.0.1:52817]
+INFO 2025-11-24 05:38:21,837 runserver HTTP GET /api/bars-tills/ 200 [0.04, 127.0.0.1:52817]
+INFO 2025-11-24 05:38:26,531 runserver HTTP OPTIONS /api/categories/ 200 [0.01, 127.0.0.1:52817]
+INFO 2025-11-24 05:38:26,532 runserver HTTP OPTIONS /api/products/?page=1&is_active=true 200 [0.00, 127.0.0.1:52868]
+INFO 2025-11-24 05:38:26,578 runserver HTTP GET /api/categories/ 200 [0.05, 127.0.0.1:52817]
+INFO 2025-11-24 05:38:26,579 runserver HTTP GET /api/products/?page=1&is_active=true 200 [0.05, 127.0.0.1:52868]
+INFO 2025-11-24 05:38:27,960 runserver HTTP GET /api/products/?page=1&is_active=true 200 [0.02, 127.0.0.1:52868]
+INFO 2025-11-24 05:39:09,843 runserver HTTP GET /api/users/me/ 200 [0.07, 127.0.0.1:52868]
+INFO 2025-11-24 05:39:09,862 runserver HTTP GET /api/bars-tills/ 200 [0.01, 127.0.0.1:52868]
+INFO 2025-11-24 05:39:16,169 runserver HTTP OPTIONS /api/orders/?page=1 200 [0.00, 127.0.0.1:52868]
+INFO 2025-11-24 05:39:16,188 runserver HTTP GET /api/orders/?page=1 200 [0.02, 127.0.0.1:52868]
+INFO 2025-11-24 05:39:20,189 runserver HTTP GET /api/products/?page=1&is_active=true 200 [0.03, 127.0.0.1:52817]
+INFO 2025-11-24 05:39:20,190 runserver HTTP GET /api/categories/ 200 [0.04, 127.0.0.1:52868]
+INFO 2025-11-24 05:39:21,434 runserver HTTP GET /api/products/?page=1&is_active=true 200 [0.02, 127.0.0.1:52868]
+INFO 2025-11-24 05:39:22,451 runserver HTTP OPTIONS /api/products/?page=1&category=14&is_active=true 200 [0.00, 127.0.0.1:52868]
+INFO 2025-11-24 05:39:22,461 runserver HTTP GET /api/products/?page=1&category=14&is_active=true 200 [0.01, 127.0.0.1:52868]
+INFO 2025-11-24 05:39:23,172 runserver HTTP OPTIONS /api/products/?page=1&category=8&is_active=true 200 [0.00, 127.0.0.1:52868]
+INFO 2025-11-24 05:39:23,182 runserver HTTP GET /api/products/?page=1&category=8&is_active=true 200 [0.01, 127.0.0.1:52868]
+INFO 2025-11-24 05:39:23,672 runserver HTTP OPTIONS /api/products/?page=1&category=7&is_active=true 200 [0.00, 127.0.0.1:52868]
+INFO 2025-11-24 05:39:23,679 runserver HTTP GET /api/products/?page=1&category=7&is_active=true 200 [0.01, 127.0.0.1:52868]
+INFO 2025-11-24 05:39:24,181 runserver HTTP OPTIONS /api/products/?page=1&category=11&is_active=true 200 [0.00, 127.0.0.1:52868]
+INFO 2025-11-24 05:39:24,189 runserver HTTP GET /api/products/?page=1&category=11&is_active=true 200 [0.01, 127.0.0.1:52868]
+INFO 2025-11-24 05:39:24,697 runserver HTTP OPTIONS /api/products/?page=1&category=13&is_active=true 200 [0.00, 127.0.0.1:52868]
+INFO 2025-11-24 05:39:24,704 runserver HTTP GET /api/products/?page=1&category=13&is_active=true 200 [0.01, 127.0.0.1:52868]
+INFO 2025-11-24 05:39:25,550 runserver HTTP OPTIONS /api/products/?page=1&category=15&is_active=true 200 [0.00, 127.0.0.1:52868]
+INFO 2025-11-24 05:39:25,561 runserver HTTP GET /api/products/?page=1&category=15&is_active=true 200 [0.01, 127.0.0.1:52868]
+INFO 2025-11-24 05:39:26,182 runserver HTTP OPTIONS /api/products/?page=1&category=12&is_active=true 200 [0.00, 127.0.0.1:52868]
+INFO 2025-11-24 05:39:26,190 runserver HTTP GET /api/products/?page=1&category=12&is_active=true 200 [0.01, 127.0.0.1:52868]
+INFO 2025-11-24 05:39:27,138 runserver HTTP GET /api/products/?page=1&category=11&is_active=true 200 [0.02, 127.0.0.1:52868]
+INFO 2025-11-24 05:39:27,683 runserver HTTP GET /api/products/?page=1&category=11&is_active=true 200 [0.02, 127.0.0.1:52868]
+INFO 2025-11-24 05:39:28,649 runserver HTTP GET /api/products/?page=1&category=13&is_active=true 200 [0.01, 127.0.0.1:52868]
+INFO 2025-11-24 05:39:30,144 runserver HTTP GET /api/products/?page=1&category=14&is_active=true 200 [0.01, 127.0.0.1:52868]
+INFO 2025-11-24 05:39:30,973 runserver HTTP GET /api/products/?page=1&is_active=true 200 [0.01, 127.0.0.1:52868]
+INFO 2025-11-24 05:39:58,364 runserver HTTP POST /api/token/ 200 [0.12, 127.0.0.1:52868]
+INFO 2025-11-24 05:39:58,410 runserver HTTP GET /api/users/me/ 200 [0.01, 127.0.0.1:52868]
+INFO 2025-11-24 05:39:58,427 runserver HTTP GET /api/bars-tills/ 200 [0.01, 127.0.0.1:52868]
+INFO 2025-11-24 05:40:03,992 runserver HTTP GET /api/categories/ 200 [0.04, 127.0.0.1:52868]
+INFO 2025-11-24 05:40:03,994 runserver HTTP GET /api/products/?page=1&is_active=true 200 [0.04, 127.0.0.1:52817]
+INFO 2025-11-24 05:40:04,996 runserver HTTP GET /api/products/?page=1&is_active=true 200 [0.01, 127.0.0.1:52817]
+INFO 2025-11-24 05:50:08,995 runserver HTTP OPTIONS /api/token/ 200 [0.05, 127.0.0.1:60483]
+INFO 2025-11-24 05:50:09,215 runserver HTTP POST /api/token/ 200 [0.20, 127.0.0.1:60483]
+INFO 2025-11-24 05:50:09,249 runserver HTTP OPTIONS /api/users/me/ 200 [0.00, 127.0.0.1:60483]
+INFO 2025-11-24 05:50:09,266 runserver HTTP GET /api/users/me/ 200 [0.02, 127.0.0.1:60483]
+INFO 2025-11-24 05:50:09,276 runserver HTTP OPTIONS /api/bars-tills/ 200 [0.00, 127.0.0.1:60483]
+INFO 2025-11-24 05:50:09,293 runserver HTTP GET /api/bars-tills/ 200 [0.02, 127.0.0.1:60483]
+INFO 2025-11-24 05:54:38,564 runserver HTTP GET /api/users/me/ 200 [0.10, 127.0.0.1:63426]
+INFO 2025-11-24 05:54:38,586 runserver HTTP GET /api/bars-tills/ 200 [0.01, 127.0.0.1:63426]
+INFO 2025-11-24 05:55:24,997 runserver HTTP GET /api/users/me/ 200 [0.04, 127.0.0.1:63426]
+INFO 2025-11-24 05:55:25,019 runserver HTTP GET /api/bars-tills/ 200 [0.01, 127.0.0.1:63426]
+WARNING 2025-11-24 05:56:29,680 runserver HTTP POST /api/token/ 401 [0.15, 127.0.0.1:64728]
+INFO 2025-11-24 05:56:57,664 runserver HTTP POST /api/token/ 200 [0.15, 127.0.0.1:64997]
+INFO 2025-11-24 05:56:57,731 runserver HTTP GET /api/users/me/ 200 [0.03, 127.0.0.1:64997]
+INFO 2025-11-24 05:56:57,750 runserver HTTP GET /api/bars-tills/ 200 [0.01, 127.0.0.1:64997]
+INFO 2025-11-24 05:57:01,583 runserver HTTP OPTIONS /api/categories/ 200 [0.00, 127.0.0.1:64997]
+INFO 2025-11-24 05:57:01,588 runserver HTTP OPTIONS /api/products/?page=1&is_active=true 200 [0.01, 127.0.0.1:65033]
+INFO 2025-11-24 05:57:01,636 runserver HTTP GET /api/categories/ 200 [0.04, 127.0.0.1:65033]
+INFO 2025-11-24 05:57:01,637 runserver HTTP GET /api/products/?page=1&is_active=true 200 [0.04, 127.0.0.1:64997]
+INFO 2025-11-24 05:57:25,095 runserver HTTP GET /api/users/me/ 200 [0.04, 127.0.0.1:65262]
+INFO 2025-11-24 05:57:25,112 runserver HTTP GET /api/bars-tills/ 200 [0.01, 127.0.0.1:65262]
+WARNING 2025-11-24 05:57:43,037 runserver HTTP POST /api/token/ 401 [0.14, 127.0.0.1:65445]
+INFO 2025-11-24 12:01:08,246 runserver HTTP OPTIONS /api/token/ 200 [0.10, 127.0.0.1:57125]
+INFO 2025-11-24 12:01:08,578 runserver HTTP POST /api/token/ 200 [0.31, 127.0.0.1:57125]
+INFO 2025-11-24 12:01:08,627 runserver HTTP OPTIONS /api/users/me/ 200 [0.00, 127.0.0.1:57125]
+INFO 2025-11-24 12:01:08,676 runserver HTTP GET /api/users/me/ 200 [0.05, 127.0.0.1:57125]
+INFO 2025-11-24 12:01:08,696 runserver HTTP OPTIONS /api/bars-tills/ 200 [0.00, 127.0.0.1:57125]
+INFO 2025-11-24 12:01:08,753 runserver HTTP GET /api/bars-tills/ 200 [0.06, 127.0.0.1:57125]
+INFO 2025-11-24 12:01:13,816 runserver HTTP OPTIONS /api/stores/ 200 [0.00, 127.0.0.1:57125]
+INFO 2025-11-24 12:01:13,845 runserver HTTP GET /api/stores/ 200 [0.03, 127.0.0.1:57125]
+INFO 2025-11-24 12:01:15,574 runserver HTTP OPTIONS /api/bars-tills/?store=3 200 [0.00, 127.0.0.1:57125]
+INFO 2025-11-24 12:01:15,600 runserver HTTP GET /api/bars-tills/?store=3 200 [0.02, 127.0.0.1:57125]
+INFO 2025-11-24 12:01:23,276 runserver HTTP OPTIONS /api/orders/?page=1 200 [0.01, 127.0.0.1:57125]
+INFO 2025-11-24 12:01:23,324 runserver HTTP GET /api/orders/?page=1 200 [0.04, 127.0.0.1:57125]
+INFO 2025-11-24 12:02:06,423 runserver HTTP GET /api/orders/?page=1 200 [0.06, 127.0.0.1:57125]
+INFO 2025-11-24 12:02:06,504 runserver HTTP OPTIONS /api/cash-ups/?page=1 200 [0.00, 127.0.0.1:57125]
+INFO 2025-11-24 12:02:06,525 runserver HTTP GET /api/cash-ups/?page=1 200 [0.02, 127.0.0.1:57125]
+INFO 2025-11-24 12:02:30,127 runserver HTTP GET /api/users/me/ 200 [0.04, 127.0.0.1:57125]
+INFO 2025-11-24 12:02:30,166 runserver HTTP GET /api/bars-tills/ 200 [0.02, 127.0.0.1:57125]
+WARNING 2025-11-24 12:03:06,505 runserver HTTP POST /api/token/ 401 [0.18, 127.0.0.1:57125]
+INFO 2025-11-24 12:03:22,114 runserver HTTP POST /api/token/ 200 [1.01, 127.0.0.1:57125]
+INFO 2025-11-24 12:03:22,523 runserver HTTP GET /api/users/me/ 200 [0.14, 127.0.0.1:57125]
+INFO 2025-11-24 12:03:22,634 runserver HTTP GET /api/bars-tills/ 200 [0.03, 127.0.0.1:57125]
+INFO 2025-11-24 12:03:31,053 runserver HTTP GET /api/orders/?page=1 200 [0.04, 127.0.0.1:57125]
+INFO 2025-11-24 12:03:46,934 runserver HTTP OPTIONS /api/categories/ 200 [0.02, 127.0.0.1:57125]
+INFO 2025-11-24 12:03:46,939 runserver HTTP OPTIONS /api/products/?page=1&is_active=true 200 [0.02, 127.0.0.1:58560]
+INFO 2025-11-24 12:03:47,018 runserver HTTP GET /api/categories/ 200 [0.08, 127.0.0.1:57125]
+INFO 2025-11-24 12:03:47,024 runserver HTTP GET /api/products/?page=1&is_active=true 200 [0.08, 127.0.0.1:58560]
+INFO 2025-11-24 12:03:48,220 runserver HTTP GET /api/products/?page=1&is_active=true 200 [0.01, 127.0.0.1:58560]
+INFO 2025-11-24 12:03:55,884 runserver HTTP GET /api/cash-ups/?page=1 200 [0.04, 127.0.0.1:58560]
+INFO 2025-11-24 12:03:55,943 runserver HTTP GET /api/bars-tills/ 200 [0.01, 127.0.0.1:58560]
+INFO 2025-11-24 12:04:08,033 runserver HTTP GET /api/orders/?page=1 200 [0.03, 127.0.0.1:58560]
+WARNING 2025-11-24 12:04:37,227 runserver HTTP POST /api/token/ 401 [0.45, 127.0.0.1:58560]
+WARNING 2025-11-24 12:04:47,046 runserver HTTP POST /api/token/ 401 [1.33, 127.0.0.1:58560]
+WARNING 2025-11-24 12:04:58,355 runserver HTTP POST /api/token/ 401 [0.20, 127.0.0.1:58560]
+INFO 2025-11-24 12:05:02,482 runserver HTTP POST /api/token/ 200 [0.14, 127.0.0.1:58560]
+INFO 2025-11-24 12:05:02,534 runserver HTTP GET /api/users/me/ 200 [0.02, 127.0.0.1:58560]
+INFO 2025-11-24 12:05:02,553 runserver HTTP GET /api/bars-tills/ 200 [0.01, 127.0.0.1:58560]
+INFO 2025-11-24 12:05:07,324 runserver HTTP GET /api/orders/?page=1 200 [0.02, 127.0.0.1:58560]
+INFO 2025-11-24 12:05:11,198 runserver HTTP GET /api/orders/?page=1 200 [0.02, 127.0.0.1:58560]
+INFO 2025-11-24 12:05:25,464 runserver HTTP GET /api/orders/?page=1 200 [0.03, 127.0.0.1:58560]
+INFO 2025-11-24 12:05:33,059 runserver HTTP GET /api/categories/ 200 [0.04, 127.0.0.1:58560]
+INFO 2025-11-24 12:05:33,061 runserver HTTP GET /api/products/?page=1&is_active=true 200 [0.04, 127.0.0.1:59533]
+INFO 2025-11-24 12:05:34,247 runserver HTTP GET /api/products/?page=1&is_active=true 200 [0.02, 127.0.0.1:59533]
+INFO 2025-11-24 12:29:37,203 runserver HTTP OPTIONS /api/token/ 200 [0.07, 127.0.0.1:59113]
+INFO 2025-11-24 12:29:37,702 runserver HTTP POST /api/token/ 200 [0.47, 127.0.0.1:59113]
+INFO 2025-11-24 12:29:37,804 runserver HTTP OPTIONS /api/users/me/ 200 [0.01, 127.0.0.1:59113]
+INFO 2025-11-24 12:29:38,013 runserver HTTP GET /api/users/me/ 200 [0.20, 127.0.0.1:59113]
+INFO 2025-11-24 12:29:38,063 runserver HTTP OPTIONS /api/bars-tills/ 200 [0.03, 127.0.0.1:59113]
+INFO 2025-11-24 12:29:38,190 runserver HTTP GET /api/bars-tills/ 200 [0.10, 127.0.0.1:59113]
+INFO 2025-11-24 12:29:55,653 runserver HTTP GET /api/users/me/ 200 [0.06, 127.0.0.1:59113]
+INFO 2025-11-24 12:29:55,982 runserver HTTP GET /api/bars-tills/ 200 [0.27, 127.0.0.1:59113]
+INFO 2025-11-24 12:31:14,926 runserver HTTP OPTIONS /api/users/me/ 200 [0.04, 127.0.0.1:60106]
+INFO 2025-11-24 12:31:15,025 runserver HTTP GET /api/users/me/ 200 [0.09, 127.0.0.1:60106]
+INFO 2025-11-24 12:31:15,047 runserver HTTP OPTIONS /api/bars-tills/ 200 [0.00, 127.0.0.1:60106]
+INFO 2025-11-24 12:31:15,072 runserver HTTP GET /api/bars-tills/ 200 [0.02, 127.0.0.1:60106]
+INFO 2025-11-24 12:34:59,087 runserver HTTP GET /api/users/me/ 200 [0.47, 127.0.0.1:61382]
+INFO 2025-11-24 12:34:59,494 runserver HTTP GET /api/bars-tills/ 200 [0.32, 127.0.0.1:61382]
+INFO 2025-11-24 12:48:41,720 runserver HTTP OPTIONS /api/token/ 200 [0.25, 127.0.0.1:56534]
+INFO 2025-11-24 12:48:43,147 runserver HTTP POST /api/token/ 200 [1.36, 127.0.0.1:56534]
+INFO 2025-11-24 12:48:43,947 runserver HTTP OPTIONS /api/users/me/ 200 [0.06, 127.0.0.1:56534]
+INFO 2025-11-24 12:48:44,073 runserver HTTP GET /api/users/me/ 200 [0.12, 127.0.0.1:56534]
+INFO 2025-11-24 12:48:44,230 runserver HTTP OPTIONS /api/bars-tills/ 200 [0.01, 127.0.0.1:56534]
+INFO 2025-11-24 12:48:44,305 runserver HTTP GET /api/bars-tills/ 200 [0.07, 127.0.0.1:56534]
+INFO 2025-11-24 12:48:57,545 runserver HTTP OPTIONS /api/stores/ 200 [0.01, 127.0.0.1:56534]
+INFO 2025-11-24 12:48:57,594 runserver HTTP GET /api/stores/ 200 [0.04, 127.0.0.1:56534]
+INFO 2025-11-24 12:49:14,408 runserver HTTP OPTIONS /api/orders/?page=1 200 [0.01, 127.0.0.1:56534]
+INFO 2025-11-24 12:49:14,464 runserver HTTP GET /api/orders/?page=1 200 [0.05, 127.0.0.1:56534]
+INFO 2025-11-24 12:49:14,477 runserver HTTP OPTIONS /api/cash-ups/?page=1 200 [0.00, 127.0.0.1:56534]
+INFO 2025-11-24 12:49:14,512 runserver HTTP GET /api/cash-ups/?page=1 200 [0.01, 127.0.0.1:56534]
+INFO 2025-11-24 12:52:01,632 runserver HTTP POST /api/token/ 200 [0.39, 127.0.0.1:59376]
+INFO 2025-11-24 12:52:01,802 runserver HTTP GET /api/users/me/ 200 [0.06, 127.0.0.1:59376]
+INFO 2025-11-24 12:52:01,872 runserver HTTP GET /api/bars-tills/ 200 [0.04, 127.0.0.1:59376]
+INFO 2025-11-24 12:52:08,177 runserver HTTP OPTIONS /api/categories/ 200 [0.02, 127.0.0.1:59376]
+INFO 2025-11-24 12:52:08,187 runserver HTTP OPTIONS /api/products/?page=1&is_active=true 200 [0.00, 127.0.0.1:59473]
+INFO 2025-11-24 12:52:08,248 runserver HTTP GET /api/categories/ 200 [0.06, 127.0.0.1:59376]
+INFO 2025-11-24 12:52:08,253 runserver HTTP GET /api/products/?page=1&is_active=true 200 [0.06, 127.0.0.1:59473]
+INFO 2025-11-24 12:52:10,237 runserver HTTP GET /api/products/?page=1&is_active=true 200 [0.03, 127.0.0.1:59376]
+INFO 2025-11-24 12:52:13,921 runserver HTTP GET /api/categories/ 200 [0.04, 127.0.0.1:59473]
+INFO 2025-11-24 12:52:13,922 runserver HTTP GET /api/products/?page=1&is_active=true 200 [0.04, 127.0.0.1:59376]
+INFO 2025-11-24 12:52:14,971 runserver HTTP GET /api/products/?page=1&is_active=true 200 [0.01, 127.0.0.1:59473]
+INFO 2025-11-24 12:54:01,690 runserver HTTP GET /api/categories/ 200 [0.16, 127.0.0.1:60977]
+INFO 2025-11-24 12:54:01,694 runserver HTTP GET /api/products/?page=1&is_active=true 200 [0.14, 127.0.0.1:60979]
+INFO 2025-11-24 12:54:07,654 runserver HTTP GET /api/products/?page=1&is_active=true 200 [0.09, 127.0.0.1:60977]
+INFO 2025-11-24 13:43:39,072 autoreload Watching for file changes with StatReloader
+INFO 2025-11-24 13:46:14,816 autoreload Watching for file changes with StatReloader
+INFO 2025-11-24 13:47:26,661 runserver HTTP OPTIONS /api/token/ 200 [0.38, 127.0.0.1:53809]
+INFO 2025-11-24 13:47:27,580 runserver HTTP POST /api/token/ 200 [0.87, 127.0.0.1:53809]
+INFO 2025-11-24 13:47:27,682 runserver HTTP OPTIONS /api/users/me/ 200 [0.01, 127.0.0.1:53809]
+INFO 2025-11-24 13:47:27,797 runserver HTTP GET /api/users/me/ 200 [0.09, 127.0.0.1:53809]
+INFO 2025-11-24 13:47:27,870 runserver HTTP OPTIONS /api/bars-tills/ 200 [0.00, 127.0.0.1:53809]
+INFO 2025-11-24 13:47:27,933 runserver HTTP GET /api/bars-tills/ 200 [0.06, 127.0.0.1:53809]
+INFO 2025-11-24 13:50:59,356 autoreload Watching for file changes with StatReloader
+INFO 2025-11-24 13:51:16,240 autoreload /Users/dave/Desktop/theSpace/bar-club-management-system/backend/config/settings.py changed, reloading.
+INFO 2025-11-24 13:51:20,720 autoreload Watching for file changes with StatReloader
+INFO 2025-11-24 13:51:50,819 autoreload /Users/dave/Desktop/theSpace/bar-club-management-system/backend/config/settings.py changed, reloading.
+INFO 2025-11-24 13:52:02,984 autoreload Watching for file changes with StatReloader
+WARNING 2025-11-24 13:54:11,593 runserver HTTP POST /api/token/ 401 [0.47, 127.0.0.1:58275]
+INFO 2025-11-24 13:54:36,976 runserver HTTP POST /api/token/ 200 [0.38, 127.0.0.1:58565]
+WARNING 2025-11-24 13:59:13,344 runserver HTTP POST /api/token/ 401 [0.26, 127.0.0.1:61283]
+WARNING 2025-11-24 13:59:14,424 runserver HTTP POST /api/token/ 401 [0.14, 127.0.0.1:61283]
+WARNING 2025-11-24 13:59:27,387 runserver HTTP GET / 404 [0.06, 127.0.0.1:61425]
+WARNING 2025-11-24 13:59:27,444 runserver HTTP GET /favicon.ico 404 [0.02, 127.0.0.1:61425]
+INFO 2025-11-24 13:59:34,161 runserver HTTP GET /admin 301 [0.01, 127.0.0.1:61425]
+INFO 2025-11-24 13:59:34,212 runserver HTTP GET /admin/ 302 [0.05, 127.0.0.1:61425]
+INFO 2025-11-24 13:59:34,263 runserver HTTP GET /admin/login/?next=/admin/ 200 [0.05, 127.0.0.1:61425]
+INFO 2025-11-24 13:59:34,297 runserver HTTP GET /static/admin/css/nav_sidebar.css 200 [0.03, 127.0.0.1:61496]
+INFO 2025-11-24 13:59:34,298 runserver HTTP GET /static/admin/css/login.css 200 [0.03, 127.0.0.1:61497]
+INFO 2025-11-24 13:59:34,298 runserver HTTP GET /static/admin/js/theme.js 200 [0.03, 127.0.0.1:61500]
+INFO 2025-11-24 13:59:34,299 runserver HTTP GET /static/admin/css/base.css 200 [0.03, 127.0.0.1:61425]
+INFO 2025-11-24 13:59:34,299 runserver HTTP GET /static/admin/css/dark_mode.css 200 [0.03, 127.0.0.1:61428]
+INFO 2025-11-24 13:59:34,299 runserver HTTP GET /static/admin/css/responsive.css 200 [0.03, 127.0.0.1:61498]
+INFO 2025-11-24 13:59:34,305 runserver HTTP GET /static/admin/js/nav_sidebar.js 200 [0.00, 127.0.0.1:61497]
+INFO 2025-11-24 14:00:15,651 runserver HTTP POST /admin/login/?next=/admin/ 302 [0.15, 127.0.0.1:61497]
+INFO 2025-11-24 14:00:15,680 runserver HTTP GET /admin/ 200 [0.03, 127.0.0.1:61497]
+INFO 2025-11-24 14:00:15,699 runserver HTTP GET /static/admin/css/dashboard.css 200 [0.01, 127.0.0.1:61497]
+INFO 2025-11-24 14:00:15,708 runserver HTTP GET /static/admin/img/icon-changelink.svg 200 [0.00, 127.0.0.1:61498]
+INFO 2025-11-24 14:00:15,709 runserver HTTP GET /static/admin/img/icon-addlink.svg 200 [0.00, 127.0.0.1:61497]
+INFO 2025-11-24 14:00:20,995 runserver HTTP GET /admin/accounts/user/add/ 200 [0.06, 127.0.0.1:61497]
+INFO 2025-11-24 14:00:21,010 runserver HTTP GET /static/admin/js/jquery.init.js 200 [0.01, 127.0.0.1:61428]
+INFO 2025-11-24 14:00:21,011 runserver HTTP GET /static/admin/js/core.js 200 [0.01, 127.0.0.1:61500]
+INFO 2025-11-24 14:00:21,011 runserver HTTP GET /static/admin/css/forms.css 200 [0.01, 127.0.0.1:61497]
+INFO 2025-11-24 14:00:21,012 runserver HTTP GET /static/admin/js/admin/RelatedObjectLookups.js 200 [0.01, 127.0.0.1:61496]
+INFO 2025-11-24 14:00:21,013 runserver HTTP GET /static/admin/js/vendor/jquery/jquery.js 200 [0.01, 127.0.0.1:61425]
+INFO 2025-11-24 14:00:21,023 runserver HTTP GET /static/admin/js/actions.js 200 [0.01, 127.0.0.1:61428]
+INFO 2025-11-24 14:00:21,023 runserver HTTP GET /static/admin/js/urlify.js 200 [0.01, 127.0.0.1:61497]
+INFO 2025-11-24 14:00:21,024 runserver HTTP GET /static/admin/css/widgets.css 200 [0.01, 127.0.0.1:61496]
+INFO 2025-11-24 14:00:21,025 runserver HTTP GET /static/admin/js/prepopulate.js 200 [0.01, 127.0.0.1:61500]
+INFO 2025-11-24 14:00:21,026 runserver HTTP GET /static/admin/js/vendor/xregexp/xregexp.js 200 [0.01, 127.0.0.1:61425]
+INFO 2025-11-24 14:00:21,028 runserver HTTP GET /admin/jsi18n/ 200 [0.02, 127.0.0.1:61498]
+INFO 2025-11-24 14:00:21,033 runserver HTTP GET /static/admin/js/prepopulate_init.js 200 [0.01, 127.0.0.1:61497]
+INFO 2025-11-24 14:00:21,036 runserver HTTP GET /static/admin/js/change_form.js 200 [0.00, 127.0.0.1:61498]
+INFO 2025-11-24 14:00:29,298 runserver HTTP GET /admin/accounts/user/ 200 [0.04, 127.0.0.1:61498]
+INFO 2025-11-24 14:00:29,316 runserver HTTP GET /static/admin/css/changelists.css 200 [0.01, 127.0.0.1:61498]
+INFO 2025-11-24 14:00:29,317 runserver HTTP GET /static/admin/img/search.svg 200 [0.01, 127.0.0.1:61425]
+INFO 2025-11-24 14:00:29,319 runserver HTTP GET /static/admin/img/icon-yes.svg 200 [0.01, 127.0.0.1:61500]
+INFO 2025-11-24 14:00:29,323 runserver HTTP GET /static/admin/img/icon-no.svg 200 [0.00, 127.0.0.1:61498]
+INFO 2025-11-24 14:00:29,327 runserver HTTP GET /static/admin/js/filters.js 200 [0.00, 127.0.0.1:61498]
+INFO 2025-11-24 14:00:29,327 runserver HTTP GET /admin/jsi18n/ 200 [0.02, 127.0.0.1:61497]
+INFO 2025-11-24 14:00:29,343 runserver HTTP GET /static/admin/img/tooltag-add.svg 200 [0.00, 127.0.0.1:61497]
+INFO 2025-11-24 14:00:29,343 runserver HTTP GET /static/admin/img/sorting-icons.svg 200 [0.00, 127.0.0.1:61498]
+INFO 2025-11-24 14:00:29,344 runserver HTTP GET /static/admin/img/icon-viewlink.svg 200 [0.00, 127.0.0.1:61500]
+WARNING 2025-11-24 14:00:50,378 runserver HTTP POST /api/token/ 401 [0.16, 127.0.0.1:62306]
+WARNING 2025-11-24 14:00:51,414 runserver HTTP POST /api/token/ 401 [0.16, 127.0.0.1:62306]
+INFO 2025-11-24 14:01:07,100 runserver HTTP POST /api/token/ 200 [0.21, 127.0.0.1:62306]
+INFO 2025-11-24 14:01:07,181 runserver HTTP GET /api/users/me/ 200 [0.03, 127.0.0.1:62306]
+INFO 2025-11-24 14:01:07,247 runserver HTTP GET /api/bars-tills/ 200 [0.02, 127.0.0.1:62306]
+INFO 2025-11-24 14:01:16,229 runserver HTTP GET /api/users/me/ 200 [0.03, 127.0.0.1:62306]
+INFO 2025-11-24 14:01:16,257 runserver HTTP GET /api/bars-tills/ 200 [0.01, 127.0.0.1:62306]
+INFO 2025-11-24 14:02:24,910 autoreload /Users/dave/Desktop/theSpace/bar-club-management-system/backend/config/settings.py changed, reloading.
+INFO 2025-11-24 14:02:28,049 autoreload Watching for file changes with StatReloader
